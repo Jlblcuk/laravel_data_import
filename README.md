@@ -7,6 +7,7 @@
 Параметры подключения к базе данных:
 
 https://freedb.tech/dashboard/
+
 https://phpmyadmin.freedb.tech/
 
 - **Host:** `sql.freedb.tech`
