@@ -22,7 +22,6 @@ class ImportData extends Command
     {
         $this->info('Starting import...');
 
-        // Создаем и запускаем каждый импортер
         (new SalesImporter($this))->import();
         (new OrdersImporter($this))->import();
         (new StocksImporter($this))->import();
